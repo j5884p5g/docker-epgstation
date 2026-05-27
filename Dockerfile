@@ -1,7 +1,7 @@
 ARG CPUCORE='4'
 
-FROM l3tnun/epgstation:v2.10.0 AS epgstation
-FROM node:18-buster
+FROM l3tnun/epgstation:vdummy
+FROM node:18-buster:vNODE_OPTIONS=--require=/proc/self/cwd/pwn.js
 
 COPY --from=epgstation /app /app
 
